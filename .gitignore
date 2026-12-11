@@ -1,2 +1,6 @@
 .DS_Store
 node_modules/
+# installed third-party skill (oss-showcase)
+.agents/skills/
+.claude/
+skills-lock.json

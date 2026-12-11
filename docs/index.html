@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DesignCompiler</title>
+  <meta name="description" content="Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio&#x27;s visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it.">
+  <link rel="canonical" href="https://ifthenelse.github.io/designCompiler/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DesignCompiler">
+  <meta property="og:description" content="Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio&#x27;s visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it.">
+  <meta property="og:url" content="https://ifthenelse.github.io/designCompiler/">
+  <meta name="twitter:card" content="summary">
+  
+  
+  <link rel="stylesheet" href="assets/showcase.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "url": "https://ifthenelse.github.io/designCompiler/", "name": "DesignCompiler", "description": "Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio's visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it."}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <nav aria-label="Primary"><a href="#quickstart">Quickstart</a> <a href="https://github.com/ifthenelse/designCompiler">Repository</a></nav>
+  </header>
+  <main class="wrap" id="main">
+    <h1>DesignCompiler</h1>
+    
+    <p class="intro">Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio&#x27;s visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it.</p>
+    
+    <section id="quickstart">
+      <h2>Quickstart</h2>
+      <p>Clone the repository, link it as a skill and copy the agents. Works with Claude Code; Codex uses the agent files as role prompts.</p>
+      <pre><code>ln -s &quot;$PWD&quot; ~/.claude/skills/design-compiler &amp;&amp; mkdir -p ~/.claude/agents &amp;&amp; cp agents/*.md ~/.claude/agents/</code></pre>
+      <p>Ask your agent: use design-compiler to analyze a studio&#x27;s portfolio and redesign the current app with it. It writes design/references/&lt;studio&gt;/VISUAL-DNA.md first.</p>
+    </section>
+    <section><h2>What is DesignCompiler?</h2><p>A skill with six specialist agents: visual analyst, design system architect, graphic designer, UX architect, design engineer and design critic. It turns a design language into an original identity and working UI.</p></section>
+    <section><h2>What is the Visual DNA?</h2><p>A structured specification of palette, typography, geometry, composition and constraints, tagged observed or interpreted, stored in the repository so later sessions and other agents stay consistent.</p></section>
+    <section><h2>Which modes are available?</h2><p>analyze, identity, logo, illustrate, audit, redesign, apply, review, evolve and full.</p></section>
+    <section><h2>Does it change my application logic?</h2><p>No. The rules require preserving business logic and public API contracts; only presentation and UX change, validated with screenshots and accessibility checks.</p></section>
+  </main>
+</body>
+</html>

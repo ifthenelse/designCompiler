@@ -1,0 +1,31 @@
+{
+  "profile": "skill",
+  "name": "DesignCompiler",
+  "summary": "Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio's visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it.",
+  "repo_url": "https://github.com/ifthenelse/designCompiler",
+  "site_url": "https://ifthenelse.github.io/designCompiler/",
+  "lang": "en",
+  "labels": {"quickstart": "Quickstart"},
+  "setup": "Clone the repository, link it as a skill and copy the agents. Works with Claude Code; Codex uses the agent files as role prompts.",
+  "example": "ln -s \"$PWD\" ~/.claude/skills/design-compiler && mkdir -p ~/.claude/agents && cp agents/*.md ~/.claude/agents/",
+  "result": "Ask your agent: use design-compiler to analyze a studio's portfolio and redesign the current app with it. It writes design/references/<studio>/VISUAL-DNA.md first.",
+  "sections": [
+    {"title": "What is DesignCompiler?", "body": "A skill with six specialist agents: visual analyst, design system architect, graphic designer, UX architect, design engineer and design critic. It turns a design language into an original identity and working UI."},
+    {"title": "What is the Visual DNA?", "body": "A structured specification of palette, typography, geometry, composition and constraints, tagged observed or interpreted, stored in the repository so later sessions and other agents stay consistent."},
+    {"title": "Which modes are available?", "body": "analyze, identity, logo, illustrate, audit, redesign, apply, review, evolve and full."},
+    {"title": "Does it change my application logic?", "body": "No. The rules require preserving business logic and public API contracts; only presentation and UX change, validated with screenshots and accessibility checks."}
+  ],
+  "evidence": {
+    "summary": ["README.md", "SKILL.md"],
+    "setup": ["README.md"],
+    "example": ["README.md"],
+    "result": ["SKILL.md"],
+    "What is DesignCompiler?": ["SKILL.md", "agents/visual-analyst.md"],
+    "What is the Visual DNA?": ["schemas/visual-dna.schema.json", "templates/visual-dna.md"],
+    "Which modes are available?": ["SKILL.md"],
+    "Does it change my application logic?": ["SKILL.md", "agents/design-engineer.md"]
+  },
+  "assets": {},
+  "llms_txt": false,
+  "schema_type": "SoftwareSourceCode"
+}
