@@ -16,12 +16,11 @@ Orchestrator skill (`SKILL.md`) + six specialist agents in `agents/`: visual-ana
 `analyze`, `identity`, `logo`, `illustrate`, `audit`, `redesign`, `apply`, `review`, `evolve`, `full`.
 
 ## Install
-Claude Code:
+Any OS (Windows, macOS, Linux):
 ```bash
-ln -s "$PWD" ~/.claude/skills/design-compiler
-mkdir -p ~/.claude/agents && cp agents/*.md ~/.claude/agents/
+npx skills add ifthenelse/designCompiler
 ```
-Codex: see `adapters/codex/README.md`.
+Claude Code, manual: `node scripts/install.mjs` (Node >= 18). Codex and others: see `adapters/`.
 
 ## Usage
 ```text
@@ -44,5 +43,5 @@ design/
   assets/{logo.svg, symbol.svg, illustration.svg, favicon.svg, brand-guidelines.md}
 ```
 
-## Status
-Concept package: structure and prompts are not yet validated end to end on both runtimes. Evals in `evals/` are the starting point.
+## Quality
+CI runs structure checks and deterministic tests on Ubuntu, macOS and Windows; model-judged evals run weekly (see `evals/README.md`). End-to-end behavior on Codex is not yet validated.

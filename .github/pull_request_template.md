@@ -1,6 +1,6 @@
 ## What and why
 
 ## Checks
-- [ ] `sh scripts/check.sh` passes
+- [ ] `node scripts/check.mjs` and `node scripts/eval.mjs` pass
 - [ ] `CHANGELOG.md` updated
 - [ ] No copied third-party artwork or trademarks
