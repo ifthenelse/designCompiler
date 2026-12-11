@@ -1,0 +1,1 @@
+Install: place the repo under the Codex skills directory (e.g. `~/.codex/skills/design-compiler`). Codex has no subagent files; use each `agents/*.md` as a role prompt for the matching phase in SKILL.md. Raster generation needs the `imagegen` skill or an external API.

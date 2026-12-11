@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Visual DNA",
+  "type": "object",
+  "required": ["source", "philosophy", "grammar", "palette", "typography", "constraints", "rules"],
+  "properties": {
+    "source": { "type": "object", "required": ["name"], "properties": { "name": {"type":"string"}, "url": {"type":"string"}, "references": {"type":"array","items":{"type":"string"}} } },
+    "philosophy": { "type": "string" },
+    "grammar": { "type": "object", "properties": { "shapes": {"type":"array","items":{"type":"string"}}, "geometry": {"type":"string"}, "composition": {"type":"string"}, "lineWeight": {"type":"string"}, "texture": {"type":"string"}, "complexity": {"type":"string"} } },
+    "semiotics": { "type": "array", "items": { "type": "string" } },
+    "palette": { "type": "array", "items": { "type": "object", "required": ["role","value"], "properties": { "role": {"type":"string"}, "value": {"type":"string"} } } },
+    "typography": { "type": "object", "properties": { "families": {"type":"array","items":{"type":"string"}}, "traits": {"type":"string"} } },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "avoided": { "type": "array", "items": { "type": "string" } },
+    "rules": { "type": "array", "items": { "type": "object", "required": ["rule","evidence"], "properties": { "rule": {"type":"string"}, "evidence": {"enum":["observed","interpreted"]}, "ref": {"type":"string"} } } }
+  }
+}
