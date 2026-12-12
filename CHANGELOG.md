@@ -7,6 +7,7 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 - Windows, macOS and Linux support: every script has a POSIX (`.sh`) and a PowerShell (`.ps1`) twin; CI matrix on all three.
 - Evaluation system: five eval cases, deterministic tests, weekly model-judged workflow.
 - Agents usable as role prompts on runtimes without subagents.
+- Eval cases now ship an example app and a starting Visual DNA (`tests/fixtures/inkwell`, placed with `--scaffold`) so they have inputs to work on.
 
 ### Changed
 - `scripts/check.sh` extended; `validate-dna.sh` now checks fields with jq; PowerShell versions added.

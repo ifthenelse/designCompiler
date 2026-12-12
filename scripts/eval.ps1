@@ -1,7 +1,7 @@
 # .\eval.ps1        deterministic tests.  .\eval.ps1 -Llm   model-judged cases (billed). POSIX: eval.sh
 param([switch]$Llm)
 Set-Location (Join-Path $PSScriptRoot '..')
-if ($Llm) { & claude plugin eval . --allow-tools 'Write,Edit,Bash' --trust-plugin; exit $LASTEXITCODE }
+if ($Llm) { & claude plugin eval . --allow-tools 'Write,Edit,Bash' --trust-plugin --scaffold; exit $LASTEXITCODE }
 $failed = 0
 function T($ok, $name) { if ($ok) { "PASS $name" } else { "FAIL $name"; $script:failed = 1 } }
 function Valid($p) { try { & "$PSScriptRoot/validate-dna.ps1" $p *> $null; $? } catch { $false } }
