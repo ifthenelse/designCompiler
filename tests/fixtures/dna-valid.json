@@ -1,0 +1,1 @@
+{"source":{"name":"Example Studio"},"philosophy":"Reduction and rhythm","grammar":{"shapes":["circle","bar"]},"palette":[{"role":"accent","value":"#ff3b00"}],"typography":{"families":["Grotesque"]},"constraints":["max 2 colors"],"rules":[{"rule":"Use a single accent","evidence":"observed","ref":"ref-01.png"}]}

@@ -1,1 +1,5 @@
-Install: symlink repo to `~/.claude/skills/design-compiler` and copy `agents/*.md` to `~/.claude/agents/` (or the project's `.claude/agents/`).
+# Claude Code
+
+macOS/Linux: `sh scripts/install.sh [--copy]`. Windows (PowerShell): `.\scripts\install.ps1 [-Copy]` (uses a junction, no admin needed).
+
+Or: `npx skills add ifthenelse/designCompiler`. Agents in `agents/` are subagent definitions; to use them as native subagents also copy them to `~/.claude/agents/` (PowerShell: `Copy-Item agents\*.md $HOME\.claude\agents\`).

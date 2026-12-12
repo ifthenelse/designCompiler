@@ -1,6 +1,6 @@
 ---
 name: design-compiler
-description: Compile a design language (studio, designer, agency, portfolio, reference images) into an original visual identity, a persistent design DNA, a design system and a working UI/UX implemented in the codebase. Use for "make this look like <studio>", logo/illustration in a given visual style, or redesigning an app consistently with extracted design principles.
+description: Compile a design language (studio, designer, agency, portfolio, reference images) into an original visual identity, a persistent design DNA, a design system and a working UI/UX implemented in the codebase. Use whenever the user wants something to look like a given studio or designer, asks for a logo, illustration or brand identity in a specific visual style, wants a UI/UX audit or redesign consistent with references, or mentions design DNA, visual language or design tokens, even if they never name this skill.
 ---
 
 # DesignCompiler — from visual language to working software
@@ -19,7 +19,7 @@ Source (studio, portfolio, references) → Parser (visual extraction) → IR (Vi
 If the user gives no mode, infer it; default to `full` for "redesign the app like X", else the narrowest mode that satisfies the request.
 
 ## Pipeline and agents
-Delegate each phase to the matching agent in `agents/` (Claude Code subagents; in Codex follow the agent file as a role prompt).
+Delegate each phase to the matching agent in `agents/`. With subagents (Claude Code), spawn one per phase. Without them (Codex, Copilot, any other runtime), read the agent file and play that role yourself for the phase, then switch: the files are written as role prompts so they work either way.
 
 1. **Visual research** — `visual-analyst`. Inputs: studio name, portfolio URL, `design/references/<source>/`. Extract: philosophy, visual grammar, semiotics/metaphors, geometric construction, shape vocabulary, composition and negative space, typography/lettering, color relationships, stroke/line weight, texture/illustration technique, complexity level, constraints, what the source systematically avoids. Output validated against `schemas/visual-dna.schema.json`, written with `templates/visual-dna.md`.
 2. **Design system** — `design-system-architect`. Turn the DNA into tokens (`schemas/design-tokens.schema.json`), type scale, spacing, grid, components, iconography, motion rules. Use `templates/design-system.md`.
@@ -36,3 +36,6 @@ style-guide-builder, design-dna-extractor, creative-direction, art-direction, lo
 
 ## References
 Load on demand from `references/`: visual-semiotics, design-methodology, typography, color-theory, composition, accessibility.
+
+## Cross-platform notes
+Every helper script has a POSIX and a PowerShell twin: `scripts/check.sh` / `scripts/check.ps1`, `scripts/validate-dna.sh` / `scripts/validate-dna.ps1`, `scripts/eval.sh` / `scripts/eval.ps1`, `scripts/install.sh` / `scripts/install.ps1`. Pick the one that matches the user's shell (Windows: PowerShell; macOS/Linux: sh) and never run the other. Build paths with the language's path utilities and use forward slashes inside generated project files.

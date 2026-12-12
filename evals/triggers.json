@@ -1,0 +1,10 @@
+[
+ {"query":"redesign my React dashboard so it feels like Studio Dumbar's identity work, and keep the API untouched","should_trigger":true},
+ {"query":"extract the visual language of pentagram's portfolio into something my agents can reuse in later sessions","should_trigger":true},
+ {"query":"make a logo for my app in the style of Mucho but original","should_trigger":true},
+ {"query":"audit my app's UX and propose a design system consistent with our brand references in design/references","should_trigger":true},
+ {"query":"fix the CSS bug where my navbar overlaps the hero on mobile","should_trigger":false},
+ {"query":"generate a color palette from this single hex code","should_trigger":false},
+ {"query":"write a README for my open source project","should_trigger":false},
+ {"query":"convert this Figma export to Tailwind classes exactly as designed","should_trigger":false}
+]
