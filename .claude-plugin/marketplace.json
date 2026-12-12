@@ -1,0 +1,12 @@
+{
+  "name": "design-compiler",
+  "owner": { "name": "ifthenelse" },
+  "plugins": [
+    {
+      "name": "design-compiler",
+      "source": "./",
+      "description": "Compile a studio's visual language into a persisted Visual DNA, then derive identity, logo, design system, UX audit and redesign.",
+      "version": "0.1.0"
+    }
+  ]
+}

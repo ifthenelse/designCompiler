@@ -20,6 +20,11 @@ Any OS (Windows, macOS, Linux):
 ```bash
 npx skills add ifthenelse/designCompiler
 ```
+Claude Desktop / Claude Code (plugin marketplace): add the marketplace `ifthenelse/designCompiler`, or in Claude Code run:
+```text
+/plugin marketplace add ifthenelse/designCompiler
+/plugin install design-compiler@design-compiler
+```
 Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). Codex and others: see `adapters/`.
 
 ## Usage
