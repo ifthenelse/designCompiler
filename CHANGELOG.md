@@ -4,6 +4,7 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 
 ## [Unreleased]
 ### Added
+- Commit messages validated against Conventional Commits 1.0.0 (commitlint) by Lefthook locally and in CI; versions validated against SemVer 2.0.0 in `check` and the release workflow; `.node-version` pins Node 26 for dev tooling.
 - Windows, macOS and Linux support: every script has a POSIX (`.sh`) and a PowerShell (`.ps1`) twin; CI matrix on all three.
 - Evaluation system: five eval cases, deterministic tests, weekly model-judged workflow.
 - Agents usable as role prompts on runtimes without subagents.
