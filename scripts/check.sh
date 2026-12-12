@@ -27,5 +27,12 @@ for d in evals/*/; do
   for need in prompt.md case.yaml; do [ -f "${d}$need" ] || bad "$d: missing $need"; done
   ls "${d}graders"/*.md >/dev/null 2>&1 || bad "$d: needs at least one grader"
 done
+# Semantic Versioning 2.0.0: package.json version and every released CHANGELOG heading
+semver='^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-((0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\.(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*))?(\+[0-9A-Za-z-]+(\.[0-9A-Za-z-]+)*)?$'
+v=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' package.json | head -1)
+printf '%s\n' "$v" | grep -Eq "$semver" || bad "package.json: version '$v' is not SemVer 2.0.0"
+for v in $(sed -n 's/^## \[\([^]]*\)\].*/\1/p' CHANGELOG.md | grep -v '^Unreleased$'); do
+  printf '%s\n' "$v" | grep -Eq "$semver" || bad "CHANGELOG.md: '$v' is not SemVer 2.0.0"
+done
 [ "$fail" = 0 ] && echo "ok: SKILL.md, $n agents, schemas, eval cases"
 exit "$fail"

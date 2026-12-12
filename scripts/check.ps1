@@ -27,5 +27,13 @@ Get-ChildItem evals -Directory | ForEach-Object {
   foreach ($need in 'prompt.md', 'case.yaml') { if (-not (Test-Path (Join-Path $_.FullName $need))) { Bad "evals/$($_.Name): missing $need" } }
   if (-not (Get-ChildItem (Join-Path $_.FullName graders) -Filter *.md -ErrorAction SilentlyContinue)) { Bad "evals/$($_.Name): needs at least one grader" }
 }
+# Semantic Versioning 2.0.0: package.json version and every released CHANGELOG heading
+$semver = '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-((0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\.(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*))?(\+[0-9A-Za-z-]+(\.[0-9A-Za-z-]+)*)?$'
+$v = (Get-Content -Raw package.json | ConvertFrom-Json).version
+if ($v -notmatch $semver) { Bad "package.json: version '$v' is not SemVer 2.0.0" }
+foreach ($m in [regex]::Matches((Get-Content -Raw CHANGELOG.md), '(?m)^## \[([^\]]+)\]')) {
+  $v = $m.Groups[1].Value
+  if ($v -ne 'Unreleased' -and $v -notmatch $semver) { Bad "CHANGELOG.md: '$v' is not SemVer 2.0.0" }
+}
 if ($script:fail -eq 0) { Write-Output "ok: SKILL.md, $($agents.Count) agents, schemas, eval cases" }
 exit $script:fail
