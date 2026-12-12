@@ -20,7 +20,7 @@ Any OS (Windows, macOS, Linux):
 ```bash
 npx skills add ifthenelse/designCompiler
 ```
-Claude Code, manual: `node scripts/install.mjs` (Node >= 18). Codex and others: see `adapters/`.
+Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). Codex and others: see `adapters/`.
 
 ## Usage
 ```text

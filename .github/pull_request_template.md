@@ -1,6 +1,6 @@
 ## What and why
 
 ## Checks
-- [ ] `node scripts/check.mjs` and `node scripts/eval.mjs` pass
+- [ ] `scripts/check` and `scripts/eval` (sh or ps1) pass
 - [ ] `CHANGELOG.md` updated
 - [ ] No copied third-party artwork or trademarks

@@ -38,4 +38,4 @@ style-guide-builder, design-dna-extractor, creative-direction, art-direction, lo
 Load on demand from `references/`: visual-semiotics, design-methodology, typography, color-theory, composition, accessibility.
 
 ## Cross-platform notes
-Helper scripts are Node.js (>= 18) with no dependencies and run the same on Windows, macOS and Linux: `node scripts/validate-dna.mjs <design-dna.json>`, `node scripts/check.mjs`, `node scripts/install.mjs`. Do not call `sh`, `bash`, `chmod` or symlinks in your own commands; build paths with the language's path utilities and use forward slashes inside generated project files. The user's shell may be PowerShell.
+Every helper script has a POSIX and a PowerShell twin: `scripts/check.sh` / `scripts/check.ps1`, `scripts/validate-dna.sh` / `scripts/validate-dna.ps1`, `scripts/eval.sh` / `scripts/eval.ps1`, `scripts/install.sh` / `scripts/install.ps1`. Pick the one that matches the user's shell (Windows: PowerShell; macOS/Linux: sh) and never run the other. Build paths with the language's path utilities and use forward slashes inside generated project files.

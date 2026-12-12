@@ -4,12 +4,12 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 
 ## [Unreleased]
 ### Added
-- Windows, macOS and Linux support: Node.js scripts replace shell scripts; CI matrix on all three.
+- Windows, macOS and Linux support: every script has a POSIX (`.sh`) and a PowerShell (`.ps1`) twin; CI matrix on all three.
 - Evaluation system: five eval cases, deterministic tests, weekly model-judged workflow.
 - Agents usable as role prompts on runtimes without subagents.
 
-### Removed
-- `scripts/check.sh`, `scripts/validate-dna.sh` (replaced by `.mjs`).
+### Changed
+- `scripts/check.sh` extended; `validate-dna.sh` now checks fields with jq; PowerShell versions added.
 
 ## [0.1.0] - 2026-12-12
 ### Added

@@ -1,8 +1,0 @@
-{
-  "name": "design-compiler",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "engines": { "node": ">=18" },
-  "scripts": { "check": "node scripts/check.mjs", "eval": "node scripts/eval.mjs" }
-}
