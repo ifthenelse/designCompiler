@@ -25,11 +25,11 @@
     <h1>DesignCompiler</h1>
     
     <p class="intro">Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio&#x27;s visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it.</p>
-    
+    <figure><a href="assets/demo.gif">Open animated demo</a><figcaption>Validating a persisted Visual DNA with scripts/validate-dna.sh: the Pentagram example reports valid, a malformed file is rejected.</figcaption></figure>
     <section id="quickstart">
       <h2>Quickstart</h2>
-      <p>Clone the repository, link it as a skill and copy the agents. Works with Claude Code; Codex uses the agent files as role prompts.</p>
-      <pre><code>ln -s &quot;$PWD&quot; ~/.claude/skills/design-compiler &amp;&amp; mkdir -p ~/.claude/agents &amp;&amp; cp agents/*.md ~/.claude/agents/</code></pre>
+      <p>Add the repo as a Claude plugin marketplace, or install it with npx skills for any supported agent. Works in Claude Desktop and Claude Code; Codex uses the agent files as role prompts.</p>
+      <pre><code>npx skills add ifthenelse/designCompiler</code></pre>
       <p>Ask your agent: use design-compiler to analyze a studio&#x27;s portfolio and redesign the current app with it. It writes design/references/&lt;studio&gt;/VISUAL-DNA.md first.</p>
     </section>
     <section><h2>What is DesignCompiler?</h2><p>A skill with six specialist agents: visual analyst, design system architect, graphic designer, UX architect, design engineer and design critic. It turns a design language into an original identity and working UI.</p></section>

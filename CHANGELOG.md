@@ -4,6 +4,7 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 
 ## [Unreleased]
 ### Added
+- Showcase refresh: terminal demo GIF, market research memo and launch plan (`.agents/showcase/`), marketplace install shown on the site.
 - Plugin marketplace manifests (`.claude-plugin/marketplace.json`, `plugin.json`) so the repo can be added in Claude Desktop and Claude Code; `npx skills add` is unchanged.
 - Commit messages validated against Conventional Commits 1.0.0 (commitlint) by Lefthook locally and in CI; versions validated against SemVer 2.0.0 in `check` and the release workflow; `.node-version` pins Node 26 for dev tooling.
 - Windows, macOS and Linux support: every script has a POSIX (`.sh`) and a PowerShell (`.ps1`) twin; CI matrix on all three.

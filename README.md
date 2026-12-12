@@ -27,6 +27,8 @@ Claude Desktop / Claude Code (plugin marketplace): add the marketplace `ifthenel
 ```
 Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). Codex and others: see `adapters/`.
 
+![Terminal recording of the Visual DNA validator](docs/assets/demo.gif)
+
 ## Usage
 ```text
 $design-compiler
