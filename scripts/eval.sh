@@ -2,7 +2,7 @@
 # sh scripts/eval.sh        deterministic tests (CI, every OS)
 # sh scripts/eval.sh --llm  model-judged cases via `claude plugin eval` (billed). Windows: eval.ps1
 cd "$(dirname "$0")/.."
-if [ "${1:-}" = "--llm" ]; then exec claude plugin eval . --allow-tools Write,Edit,Bash; fi
+if [ "${1:-}" = "--llm" ]; then exec claude plugin eval . --allow-tools Write,Edit,Bash --trust-plugin; fi
 failed=0
 t() { if [ "$1" = 0 ]; then echo "PASS $2"; else echo "FAIL $2"; failed=1; fi; }
 sh scripts/validate-dna.sh tests/fixtures/dna-valid.json >/dev/null 2>&1; t $? "valid DNA fixture passes"

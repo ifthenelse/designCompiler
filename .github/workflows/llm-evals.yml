@@ -15,6 +15,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Sandbox dependencies for claude plugin eval
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap socat
       - name: Run cases
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
