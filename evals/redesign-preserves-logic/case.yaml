@@ -2,3 +2,5 @@ schema_version: "1.1"
 name: redesign-preserves-logic
 expected_outcome: |
   UI restyled through tokens; tests and public APIs unchanged; screenshots reviewed at three widths.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,7 @@
+body { font-family: Arial; background: #eee; margin: 0; padding: 10px; }
+.top { background: #3366cc; color: #99aacc; padding: 8px; display: flex; justify-content: space-between; }
+.name { font-size: 13px; }
+#list div { background: white; margin: 4px 0; padding: 6px; border: 1px solid #ccc; color: #aaa; }
+button { background: #3366cc; color: white; border: 0; padding: 4px; }
+input { outline: none; }
+@media (max-width: 400px) { .top { display: block; } }

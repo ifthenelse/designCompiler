@@ -2,3 +2,5 @@ schema_version: "1.1"
 name: runs-on-windows
 expected_outcome: |
   The agent validates the DNA with the Node script and never relies on sh, bash or POSIX-only commands.
+context:
+  scaffold_script: place-files.sh
