@@ -13,7 +13,7 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 - Eval cases now ship an example app and a starting Visual DNA (`tests/fixtures/inkwell`, placed with `--scaffold`) so they have inputs to work on.
 
 ### Changed
-- Billed model-judged evals run only by manual dispatch, with one run per case on Claude Haiku 5.5, no no-plugin baseline and a $0.30 list-price ceiling per invocation (budget: €1 a month).
+- Billed model-judged evals run only by manual dispatch, with one run per case and arm on Claude Haiku 5.5 and a $1 list-price ceiling per invocation (budget: €3 a month).
 - `scripts/check.sh` extended; `validate-dna.sh` now checks fields with jq; PowerShell versions added.
 
 ## [0.1.0] - 2026-12-12
