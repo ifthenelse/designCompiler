@@ -3,6 +3,8 @@
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+
+## [0.2.0] - 2026-12-28
 ### Added
 - Showcase refresh: terminal demo GIF, market research memo and launch plan (`.agents/showcase/`), marketplace install shown on the site.
 - Plugin marketplace manifests (`.claude-plugin/marketplace.json`, `plugin.json`) so the repo can be added in Claude Desktop and Claude Code; `npx skills add` is unchanged.
