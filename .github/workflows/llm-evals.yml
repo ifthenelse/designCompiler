@@ -1,9 +1,7 @@
 name: LLM evals
-# Model-judged cases are billed, so they run weekly and on demand, never on PRs from forks.
+# Model-judged cases are billed, so they run only when started by hand.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 6 * * 1"
 permissions:
   contents: read
 jobs:

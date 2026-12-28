@@ -51,4 +51,4 @@ design/
 ```
 
 ## Quality
-CI runs structure checks and deterministic tests on Ubuntu, macOS and Windows; model-judged evals run weekly (see `evals/README.md`). End-to-end behavior on Codex is not yet validated.
+CI runs structure checks and deterministic tests on Ubuntu, macOS and Windows; model-judged evals run only by hand (see `evals/README.md`). End-to-end behavior on Codex is not yet validated.
