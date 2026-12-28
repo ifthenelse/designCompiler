@@ -29,13 +29,12 @@ Instructions for AI agents working in this repository.
 
 ## Eval budget
 
-Model-judged evals are billed to the Anthropic API key (console workspace `Skills`).
+Model-judged evals are billed to the Anthropic API key (console workspace `Skills`). Budget: 3 EUR a month.
 
-- `scripts/eval.sh --llm` / `eval.ps1 -Llm` default to `--runs 1 --ablation none --model claude-sonnet-5-6 --max-cost-usd 2`; the judge is Haiku. The workflow runs monthly and on demand.
-- Ask the user before any billed run, including a manual workflow dispatch.
-- Do not loosen the defaults in the scripts. For a one-off deeper measurement (with/without baseline, 3 runs) pass flags, after the user approves the cost: `sh scripts/eval.sh --llm --runs 3 --ablation with-without --max-cost-usd 10`.
-- While working on one case, add `--case <name>`.
-- `--max-cost-usd` caps a single run, not the month: the monthly limit is the workspace spend limit in the Claude Console.
+- `scripts/eval.sh --llm` / `eval.ps1 -Llm` run each case once with and once without the skill, on Claude Haiku 5.5 (agent and judge), capped at 1 USD list price per invocation. The workflow runs only by manual dispatch.
+- Ask the user before any billed run, and run at most three a month.
+- Do not loosen these flags without the user's approval.
+- The cap is per invocation: the monthly limit is the workspace spend limit in the Claude Console.
 
 ## Pull requests
 
