@@ -7,8 +7,35 @@ Instructions for AI agents working in this repository.
 - `main` is protected: work on a branch and open a pull request.
 - Run `git pull` on the branch when starting or resuming a task.
 - Write commit messages and PR text in English.
-- Commits follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/); versions follow [SemVer 2.0.0](https://semver.org/). Lefthook validates commit messages.
 - Node is pinned in `.node-version`.
+
+## Commit messages
+
+- Follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/): `<type>[optional scope][!]: <description>`, then an optional body and footers.
+- `feat` adds a feature, `fix` fixes a bug; other types: `build`, `chore`, `ci`, `docs`, `perf`, `refactor`, `style`, `test`. Mark breaking changes with `!` or a `BREAKING CHANGE:` footer.
+- Lefthook checks each message locally (`npm ci` once), CI checks them again on the PR. The squash commit title follows the same format.
+
+## Versioning
+
+- Follow [SemVer 2.0.0](https://semver.org/). Breaking change: MAJOR; `feat`: MINOR; `fix` or `perf`: PATCH. Before 1.0.0 a breaking change bumps MINOR. Other types alone do not bump.
+- A PR that needs a bump updates, in the same PR: `package.json`, `package-lock.json` (`npm version <x.y.z> --no-git-tag-version` does both), `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, and moves `CHANGELOG.md` entries from `[Unreleased]` to the new version.
+- Publish with the **Publish GitHub release** workflow (`vX.Y.Z` tag).
+
+## Architecture and efficiency
+
+- For design decisions use the `/engineering:architecture` skill (an ADR: options, trade-offs, decision) and record the outcome in the PR description.
+- Aim for high performance with the fewest tokens: search before reading, read only the needed parts, reuse results, spawn subagents only when the task requires them, use the cheapest model that does the job.
+- Prefer command-line tools (`gh`, `git`, `npm`, `claude`, cloud CLIs) over MCP servers whenever a CLI can do the task.
+
+## Eval budget
+
+Model-judged evals are billed to the Anthropic API key (console workspace `Skills`).
+
+- `scripts/eval.sh --llm` / `eval.ps1 -Llm` default to `--runs 1 --ablation none --model claude-sonnet-5-6 --max-cost-usd 2`; the judge is Haiku. The workflow runs monthly and on demand.
+- Ask the user before any billed run, including a manual workflow dispatch.
+- Do not loosen the defaults in the scripts. For a one-off deeper measurement (with/without baseline, 3 runs) pass flags, after the user approves the cost: `sh scripts/eval.sh --llm --runs 3 --ablation with-without --max-cost-usd 10`.
+- While working on one case, add `--case <name>`.
+- `--max-cost-usd` caps a single run, not the month: the monthly limit is the workspace spend limit in the Claude Console.
 
 ## Pull requests
 

@@ -3,6 +3,8 @@
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+
+## [0.2.0] - 2026-12-28
 ### Added
 - Showcase refresh: terminal demo GIF, market research memo and launch plan (`.agents/showcase/`), marketplace install shown on the site.
 - Plugin marketplace manifests (`.claude-plugin/marketplace.json`, `plugin.json`) so the repo can be added in Claude Desktop and Claude Code; `npx skills add` is unchanged.
@@ -14,6 +16,7 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 
 ### Changed
 - `scripts/check.sh` extended; `validate-dna.sh` now checks fields with jq; PowerShell versions added.
+- Model-judged evals cost less: monthly instead of weekly, one run per case, no baseline arm, Sonnet as the model under test, and a 2 USD cap per run.
 
 ## [0.1.0] - 2026-12-12
 ### Added
