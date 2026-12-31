@@ -19,7 +19,7 @@ Source (studio, portfolio, references) → Parser (visual extraction) → IR (Vi
 If the user gives no mode, infer it; default to `full` for "redesign the app like X", else the narrowest mode that satisfies the request.
 
 ## Pipeline and agents
-Delegate each phase to the matching agent in `agents/`. With subagents (Claude Code), spawn one per phase. Without them (Codex, Copilot, any other runtime), read the agent file and play that role yourself for the phase, then switch: the files are written as role prompts so they work either way.
+Use the matching role in `agents/` for each phase. Delegate when the host supports subagents and the user or host authorizes delegation. Otherwise, read the role file, perform that phase directly and switch roles for the next phase.
 
 1. **Visual research** — `visual-analyst`. Inputs: studio name, portfolio URL, `design/references/<source>/`. Extract: philosophy, visual grammar, semiotics/metaphors, geometric construction, shape vocabulary, composition and negative space, typography/lettering, color relationships, stroke/line weight, texture/illustration technique, complexity level, constraints, what the source systematically avoids. Output validated against `schemas/visual-dna.schema.json`, written with `templates/visual-dna.md`.
 2. **Design system** — `design-system-architect`. Turn the DNA into tokens (`schemas/design-tokens.schema.json`), type scale, spacing, grid, components, iconography, motion rules. Use `templates/design-system.md`.

@@ -1,8 +1,10 @@
 # DesignCompiler
 
+![DesignCompiler logo](docs/assets/icon.png)
+
 > From visual language to working software.
 
-A skill (Claude Code and Codex) that transforms any design language — a studio, designer, agency, portfolio or set of reference images — into an original visual identity, a coherent design system and a fully implemented UI/UX in your codebase.
+An agent skill that transforms any design language — a studio, designer, agency, portfolio or set of reference images — into an original visual identity, a coherent design system and a fully implemented UI/UX in your codebase.
 
 Visual Intelligence · Art Direction · UX Architecture · Design Engineering
 
@@ -18,14 +20,14 @@ Orchestrator skill (`SKILL.md`) + six specialist agents in `agents/`: visual-ana
 ## Install
 Any OS (Windows, macOS, Linux):
 ```bash
-npx skills add ifthenelse/designCompiler
+npx skills add ifthenelse/designCompiler --skill design-compiler -a codex
 ```
 Claude Desktop / Claude Code (plugin marketplace): add the marketplace `ifthenelse/designCompiler`, or in Claude Code run:
 ```text
 /plugin marketplace add ifthenelse/designCompiler
 /plugin install design-compiler@design-compiler
 ```
-Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). Codex and others: see `adapters/`.
+Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). See the [installation guide](docs/install.md) for Continue, Cursor, Goose, Hermes Agent, Aider and Ollama.
 
 ![Terminal recording of the Visual DNA validator](docs/assets/demo.gif)
 
@@ -51,4 +53,6 @@ design/
 ```
 
 ## Quality
-CI runs structure checks and deterministic tests on Ubuntu, macOS and Windows; model-judged evals run only by hand (see `evals/README.md`). End-to-end behavior on Codex is not yet validated.
+CI runs structure checks and deterministic tests on Ubuntu, macOS and Windows; model-judged evals run only by hand (see `evals/README.md`).
+
+[Project site](https://ifthenelse.github.io/designCompiler/)

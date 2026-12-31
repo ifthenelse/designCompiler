@@ -1,8 +1,9 @@
 {
   "files": {
     "assets/demo.gif": "3404ae981e3cc6b1de0ae1278b921b2b491651a456a33d097ed9fe29f9c0f11c",
-    "assets/showcase.css": "c9ce50842d626289bcf4d7a76fd711da65c37888d73a25808cf8d035a9c77b79",
-    "index.html": "d2883127046f1ec9bc06744cc968487f375caee13172efa334a3d5fd4b0fb314",
+    "assets/icon.png": "8d9c8f86d51027bc1778ae8a45fb99db22be4978e29977f3b3c34b8e210957fb",
+    "assets/showcase.css": "3bcc55d20b867245b23593ba19936bb47ae770a41a84c68ea1bd42c12741628f",
+    "index.html": "909ac3345c5a1fa597db0636790a991210163e04c0f54c4e86f1db2d6a4f9d6f",
     "sitemap.xml": "c9f28248bdcabcb26ff11ade708da15592c547fd7474880d11077b5536ee3977"
   },
   "url": "https://ifthenelse.github.io/designCompiler/"
