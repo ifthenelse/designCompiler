@@ -1,6 +1,6 @@
 ---
 name: design-compiler
-description: Compile a design language (studio, designer, agency, portfolio, reference images) into an original visual identity, a persistent design DNA, a design system and a working UI/UX implemented in the codebase. Use whenever the user wants something to look like a given studio or designer, asks for a logo, illustration or brand identity in a specific visual style, wants a UI/UX audit or redesign consistent with references, or mentions design DNA, visual language or design tokens, even if they never name this skill.
+description: Turn visual references into an original identity, reusable design specification, design system and working interface. Use to analyze a studio or designer, create a logo or illustration, audit or redesign a UI, or work with Visual DNA and design tokens.
 ---
 
 # DesignCompiler — from visual language to working software

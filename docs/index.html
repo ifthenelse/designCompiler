@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Turn visual references into a reusable design specification, an original identity and a working interface.">
+  <meta name="description" content="Agent skill for turning visual references into a reusable design specification, an original identity, a design system and a working interface.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="DesignCompiler">
-  <meta property="og:description" content="Turn visual references into a reusable design specification, an original identity and a working interface.">
+  <meta property="og:description" content="Agent skill for turning visual references into a reusable design specification, an original identity, a design system and a working interface.">
   <meta property="og:url" content="https://ifthenelse.github.io/designCompiler/">
   <meta property="og:image" content="assets/icon.png">
   <title>DesignCompiler</title>
   <link rel="canonical" href="https://ifthenelse.github.io/designCompiler/">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="stylesheet" href="assets/showcase.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "url": "https://ifthenelse.github.io/designCompiler/", "name": "DesignCompiler", "description": "Turn visual references into a reusable design specification, an original identity and a working interface.", "codeRepository": "https://github.com/ifthenelse/designCompiler"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "url": "https://ifthenelse.github.io/designCompiler/", "name": "DesignCompiler", "description": "Agent skill for turning visual references into a reusable design specification, an original identity, a design system and a working interface.", "codeRepository": "https://github.com/ifthenelse/designCompiler"}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,14 +31,32 @@
   <main class="wrap" id="main">
     <section class="hero" aria-labelledby="title">
       <h1 id="title">Design<br>Compiler</h1>
-      <img src="assets/icon.png" width="384" height="384" alt="">
-      <p class="intro">Turn visual references into a reusable design specification, an original identity and a working interface.</p>
+      <img src="assets/icon.png" width="300" height="300" alt="">
+      <p class="intro">Agent skill for turning visual references into a reusable design specification, an original identity, a design system and a working interface.</p>
     </section>
     <section class="row" id="install">
       <h2>Install</h2>
       <div>
-        <pre tabindex="0"><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a codex</code></pre>
-        <p><a href="https://github.com/ifthenelse/designCompiler/blob/main/docs/install.md">Installation guide</a> for Codex, Claude Code, Continue, Cursor, Goose, Hermes Agent, and Aider.</p>
+        <p>Run a command from your project directory with Node.js 22.20 or later and npm.</p>
+        <p><a href="https://skills.sh/ifthenelse/designcompiler/design-compiler">Find DesignCompiler on Skills.sh</a>. Run this command to choose an agent.</p>
+        <pre tabindex="0"><code>npx skills add ifthenelse/designCompiler --skill design-compiler</code></pre>
+        <dl class="install-commands" aria-label="Commands by agent">
+          <div><dt>Claude Code</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a claude-code</code></dd></div>
+          <div><dt>Cursor</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a cursor</code></dd></div>
+          <div><dt>Codex</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a codex</code></dd></div>
+          <div><dt>GitHub Copilot</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a github-copilot</code></dd></div>
+          <div><dt>Windsurf</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a windsurf</code></dd></div>
+          <div><dt>Gemini CLI</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a gemini-cli</code></dd></div>
+          <div><dt>Cline</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a cline</code></dd></div>
+          <div><dt>Amp</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a amp</code></dd></div>
+          <div><dt>Antigravity</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a antigravity</code></dd></div>
+          <div><dt>OpenClaw</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a openclaw</code></dd></div>
+          <div><dt>Hermes Agent</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a hermes-agent --global</code></dd></div>
+          <div><dt>Continue</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a continue</code></dd></div>
+          <div><dt>Goose</dt><dd><code>npx skills add ifthenelse/designCompiler --skill design-compiler -a goose</code></dd></div>
+        </dl>
+        <p>Hermes Agent installs globally in its active profile. Open or reload your agent and ask it to use <code>design-compiler</code>.</p>
+        <p><a href="https://github.com/ifthenelse/designCompiler/blob/main/docs/install.md">Aider, manual installation and prerequisites</a></p>
       </div>
     </section>
     <section class="row" id="use">

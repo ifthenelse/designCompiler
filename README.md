@@ -1,10 +1,10 @@
 # DesignCompiler
 
-![DesignCompiler logo](docs/assets/icon.png)
+<img src="docs/assets/icon.png" width="300" height="300" alt="DesignCompiler logo">
 
 > From visual language to working software.
 
-An agent skill that transforms any design language — a studio, designer, agency, portfolio or set of reference images — into an original visual identity, a coherent design system and a fully implemented UI/UX in your codebase.
+Agent skill for turning visual references into a reusable design specification, an original identity, a design system and a working interface.
 
 Visual Intelligence · Art Direction · UX Architecture · Design Engineering
 
@@ -17,17 +17,34 @@ Orchestrator skill (`SKILL.md`) + six specialist agents in `agents/`: visual-ana
 ## Modes
 `analyze`, `identity`, `logo`, `illustrate`, `audit`, `redesign`, `apply`, `review`, `evolve`, `full`.
 
-## Install
-Any OS (Windows, macOS, Linux):
-```bash
-npx skills add ifthenelse/designCompiler --skill design-compiler -a codex
-```
-Claude Desktop / Claude Code (plugin marketplace): add the marketplace `ifthenelse/designCompiler`, or in Claude Code run:
-```text
-/plugin marketplace add ifthenelse/designCompiler
-/plugin install design-compiler@design-compiler
-```
-Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). See the [installation guide](docs/install.md) for Continue, Cursor, Goose, Hermes Agent, and Aider.
+## Installation
+
+[Find DesignCompiler on Skills.sh](https://skills.sh/ifthenelse/designcompiler/design-compiler).
+
+Run one command from your project directory with Node.js 22.20 or later and npm. The Skills.sh command prompts you to select an agent. The other commands target a specific client.
+
+| Install via | Command |
+| --- | --- |
+| Skills.sh | `npx skills add ifthenelse/designCompiler --skill design-compiler` |
+| Claude Code | `npx skills add ifthenelse/designCompiler --skill design-compiler -a claude-code` |
+| Cursor | `npx skills add ifthenelse/designCompiler --skill design-compiler -a cursor` |
+| Codex | `npx skills add ifthenelse/designCompiler --skill design-compiler -a codex` |
+| GitHub Copilot | `npx skills add ifthenelse/designCompiler --skill design-compiler -a github-copilot` |
+| Windsurf | `npx skills add ifthenelse/designCompiler --skill design-compiler -a windsurf` |
+| Gemini CLI | `npx skills add ifthenelse/designCompiler --skill design-compiler -a gemini-cli` |
+| Cline | `npx skills add ifthenelse/designCompiler --skill design-compiler -a cline` |
+| Amp | `npx skills add ifthenelse/designCompiler --skill design-compiler -a amp` |
+| Antigravity | `npx skills add ifthenelse/designCompiler --skill design-compiler -a antigravity` |
+| OpenClaw | `npx skills add ifthenelse/designCompiler --skill design-compiler -a openclaw` |
+| Hermes Agent | `npx skills add ifthenelse/designCompiler --skill design-compiler -a hermes-agent --global` |
+| Continue | `npx skills add ifthenelse/designCompiler --skill design-compiler -a continue` |
+| Goose | `npx skills add ifthenelse/designCompiler --skill design-compiler -a goose` |
+
+Hermes Agent uses a global install in its active profile. Open or reload your agent in the target project and ask it to use `design-compiler`. In Codex, you can invoke `$design-compiler`. For GitHub Copilot, use an [Agent Skills-compatible client](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills).
+
+The client list includes the ten featured on the [Skills.sh homepage](https://skills.sh), plus Hermes Agent, Continue and Goose.
+
+[Aider, manual installation and prerequisites](docs/install.md)
 
 ![Terminal recording of the Visual DNA validator](docs/assets/demo.gif)
 
@@ -55,4 +72,4 @@ design/
 ## Quality
 CI runs structure checks and deterministic tests on Ubuntu, macOS and Windows; model-judged evals run only by hand (see `evals/README.md`).
 
-[Project site](https://ifthenelse.github.io/designCompiler/)
+[Skill instructions](SKILL.md) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Project site](https://ifthenelse.github.io/designCompiler/)
