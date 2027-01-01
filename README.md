@@ -27,7 +27,7 @@ Claude Desktop / Claude Code (plugin marketplace): add the marketplace `ifthenel
 /plugin marketplace add ifthenelse/designCompiler
 /plugin install design-compiler@design-compiler
 ```
-Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). See the [installation guide](docs/install.md) for Continue, Cursor, Goose, Hermes Agent, Aider and Ollama.
+Claude Code, manual: `sh scripts/install.sh` (macOS/Linux) or `.\scripts\install.ps1` (Windows). See the [installation guide](docs/install.md) for Continue, Cursor, Goose, Hermes Agent, and Aider.
 
 ![Terminal recording of the Visual DNA validator](docs/assets/demo.gif)
 
