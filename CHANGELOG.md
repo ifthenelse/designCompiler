@@ -4,6 +4,11 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 
 ## [Unreleased]
 
+## [0.3.0] - 2027-01-01
+### Added
+- Add a Codex plugin marketplace and native installation guidance.
+- Refresh the social image.
+
 ## [0.2.0] - 2026-12-28
 ### Added
 - Add client-specific installation guidance and a project landing page.

@@ -1,10 +1,14 @@
 {
   "name": "design-compiler",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Compile a studio's visual language into a persisted Visual DNA, then derive identity, logo, design system, UX audit and redesign.",
-  "author": { "name": "ifthenelse" },
+  "author": {
+    "name": "ifthenelse"
+  },
   "homepage": "https://ifthenelse.github.io/designCompiler/",
   "repository": "https://github.com/ifthenelse/designCompiler",
   "license": "MIT",
-  "skills": ["./"]
+  "skills": [
+    "./"
+  ]
 }

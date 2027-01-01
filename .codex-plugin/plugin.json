@@ -1,0 +1,8 @@
+{
+  "name": "design-compiler",
+  "version": "0.3.0",
+  "description": "Turn visual references into a design system.",
+  "skills": [
+    "./skills/design-compiler"
+  ]
+}

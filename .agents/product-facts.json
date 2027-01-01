@@ -77,60 +77,12 @@
   "schema_type": "SoftwareSourceCode",
   "package_installs": [
     {
+      "label": "Codex marketplace",
+      "command": "codex plugin marketplace add ifthenelse/designCompiler"
+    },
+    {
       "label": "Skills.sh",
       "command": "npx skills add ifthenelse/designCompiler --skill design-compiler"
-    },
-    {
-      "label": "Claude Code",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a claude-code"
-    },
-    {
-      "label": "Cursor",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a cursor"
-    },
-    {
-      "label": "Codex",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a codex"
-    },
-    {
-      "label": "GitHub Copilot",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a github-copilot"
-    },
-    {
-      "label": "Windsurf",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a windsurf"
-    },
-    {
-      "label": "Gemini CLI",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a gemini-cli"
-    },
-    {
-      "label": "Cline",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a cline"
-    },
-    {
-      "label": "Amp",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a amp"
-    },
-    {
-      "label": "Antigravity",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a antigravity"
-    },
-    {
-      "label": "OpenClaw",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a openclaw"
-    },
-    {
-      "label": "Hermes Agent",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a hermes-agent --global"
-    },
-    {
-      "label": "Continue",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a continue"
-    },
-    {
-      "label": "Goose",
-      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a goose"
     }
   ],
   "install_guide": "https://github.com/ifthenelse/designCompiler/blob/main/docs/install.md"

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Design tokens",
+  "type": "object",
+  "required": ["color", "typography", "spacing"],
+  "properties": {
+    "color": { "type": "object", "additionalProperties": { "type": "string" } },
+    "typography": { "type": "object", "properties": { "fontFamily": {"type":"object"}, "scale": {"type":"object"}, "lineHeight": {"type":"object"} } },
+    "spacing": { "type": "object", "additionalProperties": { "type": "string" } },
+    "radius": { "type": "object", "additionalProperties": { "type": "string" } },
+    "stroke": { "type": "object", "additionalProperties": { "type": "string" } },
+    "motion": { "type": "object", "additionalProperties": { "type": "string" } }
+  }
+}
