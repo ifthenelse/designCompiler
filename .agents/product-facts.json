@@ -1,14 +1,14 @@
 {
   "profile": "skill",
   "name": "DesignCompiler",
-  "summary": "Getting a coding agent to restyle an app like a given design studio usually means re-explaining the style every session. DesignCompiler extracts a studio's visual language once, saves it in your repo as a Visual DNA, and uses specialist agents to build identity, design system and UI/UX from it.",
+  "summary": "Agent skill for turning visual references into a reusable design specification, an original identity, a design system and a working interface.",
   "repo_url": "https://github.com/ifthenelse/designCompiler",
   "site_url": "https://ifthenelse.github.io/designCompiler/",
   "lang": "en",
   "labels": {
     "quickstart": "Quickstart"
   },
-  "setup": "Add the repo as a Claude plugin marketplace, or install it with npx skills for any supported agent. Works in Claude Desktop and Claude Code; Codex uses the agent files as role prompts.",
+  "setup": "Open your project in the agent and ask it to use design-compiler.",
   "example": "npx skills add ifthenelse/designCompiler",
   "result": "Ask your agent: use design-compiler to analyze a studio's portfolio and redesign the current app with it. It writes design/references/<studio>/VISUAL-DNA.md first.",
   "sections": [
@@ -68,18 +68,70 @@
       "path": "assets/demo.gif",
       "alt": "Terminal recording of the Visual DNA validator",
       "caption": "Validating a persisted Visual DNA with scripts/validate-dna.sh: the Pentagram example reports valid, a malformed file is rejected."
+    },
+    "logo": {
+      "path": "assets/icon.png"
     }
   },
   "llms_txt": false,
   "schema_type": "SoftwareSourceCode",
   "package_installs": [
     {
-      "label": "Any agent (npx skills)",
-      "command": "npx skills add ifthenelse/designCompiler"
+      "label": "Skills.sh",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler"
     },
     {
-      "label": "Claude Code plugin marketplace",
-      "command": "/plugin marketplace add ifthenelse/designCompiler"
+      "label": "Claude Code",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a claude-code"
+    },
+    {
+      "label": "Cursor",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a cursor"
+    },
+    {
+      "label": "Codex",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a codex"
+    },
+    {
+      "label": "GitHub Copilot",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a github-copilot"
+    },
+    {
+      "label": "Windsurf",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a windsurf"
+    },
+    {
+      "label": "Gemini CLI",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a gemini-cli"
+    },
+    {
+      "label": "Cline",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a cline"
+    },
+    {
+      "label": "Amp",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a amp"
+    },
+    {
+      "label": "Antigravity",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a antigravity"
+    },
+    {
+      "label": "OpenClaw",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a openclaw"
+    },
+    {
+      "label": "Hermes Agent",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a hermes-agent --global"
+    },
+    {
+      "label": "Continue",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a continue"
+    },
+    {
+      "label": "Goose",
+      "command": "npx skills add ifthenelse/designCompiler --skill design-compiler -a goose"
     }
-  ]
+  ],
+  "install_guide": "https://github.com/ifthenelse/designCompiler/blob/main/docs/install.md"
 }
