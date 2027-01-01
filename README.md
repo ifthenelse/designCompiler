@@ -62,6 +62,8 @@ For Continue, replace `.agents/skills` in both commands with `.continue/skills`.
 
 ### Skills.sh
 
+For a reproducible installation, review the publisher and pin a reviewed Git commit. Apply the same review before updating a marketplace plugin.
+
 ```sh
 npx skills add ifthenelse/designCompiler --skill design-compiler
 ```

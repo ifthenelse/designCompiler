@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   evals:
-    if: github.repository == 'ifthenelse/designCompiler'
+    if: github.repository == 'ifthenelse/designCompiler' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -15,12 +15,13 @@ jobs:
           persist-credentials: false
       - name: Sandbox dependencies for claude plugin eval
         run: sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap socat
+      - name: Install pinned Claude Code CLI
+        run: npm i -g @anthropic-ai/claude-code@2.1.358
       - name: Run cases
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           if [ -z "$ANTHROPIC_API_KEY" ]; then exit 0; fi
-          npm i -g @anthropic-ai/claude-code
           sh scripts/eval.sh --llm
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
